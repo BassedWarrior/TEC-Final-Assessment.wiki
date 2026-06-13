@@ -17,8 +17,8 @@ The MLB Baseball Game Simulator is built on a microservices architecture, compos
 | **Database** | PostgreSQL 12+ | 5432 | — |
 
 ## Data Flow
-1. **User Interaction:** The user interacts with the **Frontend** (`/frontend/`) SPA, selecting players and submitting lineup cards.
-2. **Request Handling:** The request is sent to the **Backend API** (`/backend/`), which resolves player IDs to their stat arrays and proxies the simulation request to the Model API.
+1. **User Interaction:** The user interacts with the **proxy (nginx)** which serves the frontend, selecting players and submitting lineup cards.
+2. **Request Handling:** The request is sent to the **Backend API** through nginx, which resolves player IDs to their stat arrays and proxies the simulation request to the Model API.
 3. **Simulation:** The **Model API** (`/model/model_api/`) runs `N` Monte Carlo simulations using a LightGBM model trained on 2024–2025 Statcast data to predict the outcome of each plate appearance.
 4. **Persistence & Delivery:** The **Backend API** aggregates the raw simulation output into averages, stores the results in **PostgreSQL**, and returns them to the frontend for display.
 ```
