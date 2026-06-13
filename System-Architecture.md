@@ -3,7 +3,10 @@
 The MLB Baseball Game Simulator is built on a microservices architecture, composed of four primary components that interact to deliver simulation results to the end-user.
 
 ## System Architecture Diagram
-![Architecture Diagram](https://github.com/BassedWarrior/TEC-Final-Assessment/blob/development/images/architecture.png?raw=true)
+
+<img width="645" height="446" alt="ARCHITECTURE_DARK_DIAGRAM drawio" src="https://github.com/user-attachments/assets/9b3fc302-bb56-47a8-95a1-e470e5a5d542" />
+
+
 
 ## Component Breakdown
 | Service | Technology Stack | Port | Location in Repo |
