@@ -39,6 +39,6 @@ INFRA1(config-if)#ip nat outside
 INFRA1(config)#interface g0/0/1
 INFRA1(config-if)#ip nat inside
 
-INFRA1(config)#ip nat inside source static tcp 172.16.10.154 443 interface g0/0/0 6543
+INFRA1(config)#ip nat inside source static tcp 172.16.10.144 443 interface g0/0/0 6543
 ```
 
